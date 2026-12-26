@@ -1,0 +1,29 @@
+[build-system]
+requires = ["briefcase>=0.3.20"]
+build-backend = "briefcase.integrations setuptools"
+
+[tool.briefcase]
+project_name = "Board Game Calculator"
+bundle = "com.example"
+version = "0.1.1"
+url = "https://mojzagreb.info/zagreb/prvo-ekipno-prvenstvo-cro-lisica-na-555-lokacija"
+license = "MIT"
+author = "Dominik Turk"
+author_email = "domi15.dt@gmail.com"
+
+[tool.briefcase.app.boardgamecalculator]
+formal_name = "CRO Lisica Kalkulator"
+description = "Kalkulator za kartašku igru CRO Lisica."
+long_description = "Made in Sveta Nedelja."
+sources = ["src/boardgamecalculator"]
+requires = [
+    "toga>=0.5.3",
+]
+
+[tool.briefcase.app.boardgamecalculator.android]
+requires = [
+    "toga-android>=0.5.3",
+]
+build_gradle_dependencies = [
+    "com.google.android.material:material:1.12.0",
+]

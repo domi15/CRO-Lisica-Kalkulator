@@ -1,0 +1,313 @@
+Date/Time:       2026-12-26 17:24:23 
+Command line:    C:\Users\domi1\AppData\Local\Programs\Python\Python313\Scripts\briefcase run android -d @beePhone-31
+
+OS Release:      Windows 11
+OS Version:      10.0.26300
+Architecture:    AMD64
+Platform:        Windows-11-10.0.26300-SP0
+
+Python exe:      C:\Users\domi1\AppData\Local\Programs\Python\Python313\python.exe
+Python version:  3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]
+Virtual env:     False
+Conda env:       False
+
+Briefcase:       0.4.8
+Target platform: android
+Target format:   gradle
+
+Environment Variables:
+	3DVPATH=C:\AMD\Chipset_Software\Binaries\3D_V-Cache_Performance_Optimizer_Driver\
+	ACSETUPSVCPORT=23210
+	ALLUSERSPROFILE=C:\ProgramData
+	APPDATA=C:\Users\domi1\AppData\Roaming
+	COMMONPROGRAMFILES=C:\Program Files\Common Files
+	COMMONPROGRAMFILES(X86)=C:\Program Files (x86)\Common Files
+	COMMONPROGRAMW6432=C:\Program Files\Common Files
+	COMPUTERNAME=WHITENIGGER
+	COMSPEC=C:\WINDOWS\system32\cmd.exe
+	DRIVERDATA=C:\Windows\System32\Drivers\DriverData
+	ENABLELOG=INFO
+	HOMEDRIVE=C:
+	HOMEPATH=\Users\domi1
+	JD2_HOME=C:\Users\domi1\AppData\Local\JDownloader 2
+	LOCALAPPDATA=C:\Users\domi1\AppData\Local
+	LOGONSERVER=\\WHITENIGGER
+	NUMBER_OF_PROCESSORS=16
+	ONEDRIVE=C:\Users\domi1\OneDrive
+	OS=Windows_NT
+	PATH=C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\dotnet\;C:\Users\domi1\AppData\Local\Muse Hub\lib;C:\Program Files (x86)\Common Files\Propellerhead Software\ReWire\;C:\Program Files\Common Files\Propellerhead Software\ReWire\;C:\Program Files\Git\cmd;C:\Users\domi1\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\domi1\AppData\Local\Programs\Python\Python313\;C:\Users\domi1\AppData\Local\Programs\Python\Launcher\;C:\Users\domi1\AppData\Local\Microsoft\WindowsApps;C:\Users\domi1\.dotnet\tools;C:\Users\domi1\AppData\Local\Muse Hub\lib;C:\Users\domi1\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\domi1\AppData\Local\Python\bin;C:\Users\domi1\AppData\Local\GitHubDesktop\bin
+	PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC
+	PROCESSOR_ARCHITECTURE=AMD64
+	PROCESSOR_IDENTIFIER=AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+	PROCESSOR_LEVEL=25
+	PROCESSOR_REVISION=6102
+	PROGRAMDATA=C:\ProgramData
+	PROGRAMFILES=C:\Program Files
+	PROGRAMFILES(X86)=C:\Program Files (x86)
+	PROGRAMW6432=C:\Program Files
+	PROMPT=$P$G
+	PSMODULEPATH=C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+	PUBLIC=C:\Users\Public
+	RLSSVCPORT=22112
+	SESSIONNAME=Console
+	SYSTEMDRIVE=C:
+	SYSTEMROOT=C:\WINDOWS
+	TEMP=C:\Users\domi1\AppData\Local\Temp
+	TMP=C:\Users\domi1\AppData\Local\Temp
+	USERDOMAIN=WHITENIGGER
+	USERDOMAIN_ROAMINGPROFILE=WHITENIGGER
+	USERNAME=domi1
+	USERPROFILE=C:\Users\domi1
+	VBOX_HWVIRTEX_IGNORE_SVM_IN_USE=1
+	VBOX_MSI_INSTALL_PATH=C:\Program Files\Oracle\VirtualBox\
+	WINDIR=C:\WINDOWS
+	WSLENV=WT_SESSION:WT_PROFILE_ID:
+	WT_PROFILE_ID={0caa0dad-35be-5f56-a8ff-afceeeaa6101}
+	WT_SESSION=f3692e13-3c34-45df-95e1-4f8865f0abdf
+
+pyproject.toml:
+[build-system]
+requires = ["briefcase>=0.3.20"]
+build-backend = "briefcase.integrations setuptools"
+
+[tool.briefcase]
+project_name = "Board Game Calculator"
+bundle = "com.example"
+version = "0.1.0"
+url = "https://example.com/board-game-calculator"
+license = "MIT"
+author = "Your Name"
+author_email = "you@example.com"
+
+[tool.briefcase.app.boardgamecalculator]
+formal_name = "Board Game Calculator"
+description = "A four-player board game score calculator."
+long_description = "Track four players, enter round predictions and actual scores, and automatically calculate points."
+sources = ["src/boardgamecalculator"]
+requires = [
+    "toga>=0.5.3",
+]
+
+[tool.briefcase.app.boardgamecalculator.android]
+requires = [
+    "toga-android>=0.5.3",
+]
+
+Briefcase Log:
+[17:24:20]                                                                                                                                                            console.py:367
+           ********************************************************************************                                                                           console.py:367
+           **                  WARNING: Deprecated author configuration                  **                                                                           console.py:367
+           ********************************************************************************                                                                           console.py:367
+                                                                                                                                                                      console.py:367
+             The `author` and `author_email` settings have been deprecated in favour of a                                                                             console.py:367
+             PEP 621 formatted `authors` setting.                                                                                                                     console.py:367
+                                                                                                                                                                      console.py:367
+             Update your configuration to use `authors`:                                                                                                              console.py:367
+                                                                                                                                                                      console.py:367
+                 authors = [                                                                                                                                          console.py:367
+                     {name = "Your Name", email = "you@example.com"},                                                                                                 console.py:367
+                 ]                                                                                                                                                    console.py:367
+                                                                                                                                                                      console.py:367
+             See https://briefcase.beeware.org/en/latest/reference/configuration/#authors                                                                             console.py:367
+                                                                                                                                                                      console.py:367
+           ********************************************************************************                                                                           console.py:367
+                                                                                                                                                                      console.py:367
+           ********************************************************************************                                                                           console.py:367
+           **                       WARNING: Invalid project name                        **                                                                           console.py:367
+           ********************************************************************************                                                                           console.py:367
+                                                                                                                                                                      console.py:367
+             'Board Game Calculator' is not a valid PEP 621 project name and cannot be                                                                                console.py:367
+             normalized. Briefcase currently accepts invalid `project_name` values in the                                                                             console.py:367
+             `[tool.briefcase]` configuration, but this may become an error in a future                                                                               console.py:367
+             version.                                                                                                                                                 console.py:367
+                                                                                                                                                                      console.py:367
+             Update `project_name` to a valid PEP 621 project name.                                                                                                   console.py:367
+                                                                                                                                                                      console.py:367
+           ********************************************************************************                                                                           console.py:367
+           Using JDK at C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\java17                                                                                java.py:273
+           Using Android SDK at C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                            android_sdk.py:505
+           Android emulator is already installed.                                                                                                                 android_sdk.py:779
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\platform-tools\adb.exe' devices -l                                      subprocess.py:845
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     C:\Users\domi1\Downloads\board_game_calculator                                                                                                  subprocess.py:845
+[17:24:22] >>> Command Output:                                                                                                                                     subprocess.py:845
+           >>>     * daemon not running; starting now at tcp:5037                                                                                                  subprocess.py:845
+           >>>     * daemon started successfully                                                                                                                   subprocess.py:845
+           >>>     List of devices attached                                                                                                                        subprocess.py:845
+           >>>                                                                                                                                                     subprocess.py:845
+           >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\emulator\emulator.exe' -list-avds                                       subprocess.py:845
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     C:\Users\domi1\Downloads\board_game_calculator                                                                                                  subprocess.py:845
+           >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+                                                                                                                                                                      __main__.py:42
+           Invalid device emulator AVD '@beePhone-31'                                                                                                                 __main__.py:43
+           Saving log... started                                                                                                                                      console.py:566
+
+Main thread traceback:
+╭─────────────────────────────────────────────────────────────────────── Traceback (most recent call last) ────────────────────────────────────────────────────────────────────────╮
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\integrations\android_sdk.py:1188 in select_target_device                                      │
+│                                                                                                                                                                                  │
+│   1185 │   │   │   # If a device or AVD has been provided, check it against the available                                                                                        │
+│   1186 │   │   │   # device list.                                                                                                                                                │
+│   1187 │   │   │   try:                                                                                                                                                          │
+│ ❱ 1188 │   │   │   │   name = device_index[device_or_avd]                                                                                                                        │
+│   1189 │   │   │   │                                                                                                                                                             │
+│   1190 │   │   │   │   if device_or_avd.startswith("@"):                                                                                                                         │
+│   1191 │   │   │   │   │   # specifier is an AVD                                                                                                                                 │
+│                                                                                                                                                                                  │
+│ ╭──────────────────────────────────────────── locals ────────────────────────────────────────────╮                                                                               │
+│ │         choices = {}                                                                           │                                                                               │
+│ │    device_index = {}                                                                           │                                                                               │
+│ │   device_or_avd = '@beePhone-31'                                                               │                                                                               │
+│ │         id_type = 'emulator AVD'                                                               │                                                                               │
+│ │    running_avds = {}                                                                           │                                                                               │
+│ │ running_devices = {}                                                                           │                                                                               │
+│ │            self = <briefcase.integrations.android_sdk.AndroidSDK object at 0x000001FEBB69C1A0> │                                                                               │
+│ ╰────────────────────────────────────────────────────────────────────────────────────────────────╯                                                                               │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+KeyError: '@beePhone-31'
+
+The above exception was the direct cause of the following exception:
+
+╭─────────────────────────────────────────────────────────────────────── Traceback (most recent call last) ────────────────────────────────────────────────────────────────────────╮
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\__main__.py:27 in main                                                                        │
+│                                                                                                                                                                                  │
+│   24 │   │   │   Path.cwd() / "pyproject.toml",                                                                                                                                  │
+│   25 │   │   │   overrides=overrides,                                                                                                                                            │
+│   26 │   │   )                                                                                                                                                                   │
+│ ❱ 27 │   │   command(**options)                                                                                                                                                  │
+│   28 │   except HelpText as e:                                                                                                                                                   │
+│   29 │   │   console.info()                                                                                                                                                      │
+│   30 │   │   console.info(str(e))                                                                                                                                                │
+│                                                                                                                                                                                  │
+│ ╭────────────────────────────────────────────── locals ──────────────────────────────────────────────╮                                                                           │
+│ │       command = <briefcase.platforms.android.gradle.GradleRunCommand object at 0x000001FEBB58B8C0> │                                                                           │
+│ │       console = <briefcase.console.Console object at 0x000001FEB802B380>                           │                                                                           │
+│ │             e = InvalidDeviceError('emulator AVD', '@beePhone-31')                                 │                                                                           │
+│ │ extra_cmdline = ['-d', '@beePhone-31']                                                             │                                                                           │
+│ │       options = {                                                                                  │                                                                           │
+│ │                 │   'appname': None,                                                               │                                                                           │
+│ │                 │   'update': False,                                                               │                                                                           │
+│ │                 │   'update_requirements': False,                                                  │                                                                           │
+│ │                 │   'update_support': False,                                                       │                                                                           │
+│ │                 │   'update_stub': False,                                                          │                                                                           │
+│ │                 │   'update_resources': False,                                                     │                                                                           │
+│ │                 │   'no_update': False,                                                            │                                                                           │
+│ │                 │   'test_mode': False,                                                            │                                                                           │
+│ │                 │   'debugger': None,                                                              │                                                                           │
+│ │                 │   'debugger_host': 'localhost',                                                  │                                                                           │
+│ │                 │   ... +8                                                                         │                                                                           │
+│ │                 }                                                                                  │                                                                           │
+│ │     overrides = {}                                                                                 │                                                                           │
+│ │        result = 200                                                                                │                                                                           │
+│ ╰────────────────────────────────────────────────────────────────────────────────────────────────────╯                                                                           │
+│                                                                                                                                                                                  │
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\commands\run.py:409 in __call__                                                               │
+│                                                                                                                                                                                  │
+│   406 │   │   )                                                                                                                                                                  │
+│   407 │   │   app = finalized[app.app_name]                                                                                                                                      │
+│   408 │   │                                                                                                                                                                      │
+│ ❱ 409 │   │   self.prepare_target(app, **options)                                                                                                                                │
+│   410 │   │                                                                                                                                                                      │
+│   411 │   │   needs_create = not self.bundle_path(app).exists()                                                                                                                  │
+│   412 │   │   if not needs_create:                                                                                                                                               │
+│                                                                                                                                                                                  │
+│ ╭────────────────────────────────────────────────── locals ──────────────────────────────────────────────────╮                                                                   │
+│ │                 app = <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>                          │                                                                   │
+│ │             appname = None                                                                                 │                                                                   │
+│ │            debugger = None                                                                                 │                                                                   │
+│ │       debugger_host = 'localhost'                                                                          │                                                                   │
+│ │       debugger_port = 5678                                                                                 │                                                                   │
+│ │    default_app_name = None                                                                                 │                                                                   │
+│ │           finalized = {'boardgamecalculator': <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>} │                                                                   │
+│ │           no_update = False                                                                                │                                                                   │
+│ │             options = {                                                                                    │                                                                   │
+│ │                       │   'device_or_avd': '@beePhone-31',                                                 │                                                                   │
+│ │                       │   'extra_emulator_args': None,                                                     │                                                                   │
+│ │                       │   'shutdown_on_exit': False,                                                       │                                                                   │
+│ │                       │   'revoke_permissions': None,                                                      │                                                                   │
+│ │                       │   'forward_ports': None,                                                           │                                                                   │
+│ │                       │   'reverse_ports': None                                                            │                                                                   │
+│ │                       }                                                                                    │                                                                   │
+│ │         passthrough = []                                                                                   │                                                                   │
+│ │                self = <briefcase.platforms.android.gradle.GradleRunCommand object at 0x000001FEBB58B8C0>   │                                                                   │
+│ │           test_mode = False                                                                                │                                                                   │
+│ │              update = False                                                                                │                                                                   │
+│ │ update_requirements = False                                                                                │                                                                   │
+│ │    update_resources = False                                                                                │                                                                   │
+│ │         update_stub = False                                                                                │                                                                   │
+│ │      update_support = False                                                                                │                                                                   │
+│ ╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯                                                                   │
+│                                                                                                                                                                                  │
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\platforms\android\gradle.py:475 in prepare_target                                             │
+│                                                                                                                                                                                  │
+│   472 │   │   │   be asked to select a device. If `"auto"`, a default "beePhone"                                                                                                 │
+│   473 │   │   │   device will be selected (and created if necessary).                                                                                                            │
+│   474 │   │   """                                                                                                                                                                │
+│ ❱ 475 │   │   device, name, avd = self.tools.android_sdk.select_target_device(device_or_avd)                                                                                     │
+│   476 │   │                                                                                                                                                                      │
+│   477 │   │   # If there's no device ID, that means the emulator isn't running.                                                                                                  │
+│   478 │   │   # If there's no AVD either, it means the user has chosen to create                                                                                                 │
+│                                                                                                                                                                                  │
+│ ╭────────────────────────────────────────────────────────────────────── locals ──────────────────────────────────────────────────────────────────────╮                           │
+│ │           app = <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>                                                                        │                           │
+│ │ device_or_avd = '@beePhone-31'                                                                                                                     │                           │
+│ │       options = {'extra_emulator_args': None, 'shutdown_on_exit': False, 'revoke_permissions': None, 'forward_ports': None, 'reverse_ports': None} │                           │
+│ │          self = <briefcase.platforms.android.gradle.GradleRunCommand object at 0x000001FEBB58B8C0>                                                 │                           │
+│ ╰────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯                           │
+│                                                                                                                                                                                  │
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\integrations\android_sdk.py:1217 in select_target_device                                      │
+│                                                                                                                                                                                  │
+│   1214 │   │   │   │   id_type = (                                                                                                                                               │
+│   1215 │   │   │   │   │   "emulator AVD" if device_or_avd.startswith("@") else "device ID"                                                                                      │
+│   1216 │   │   │   │   )                                                                                                                                                         │
+│ ❱ 1217 │   │   │   │   raise InvalidDeviceError(id_type, device_or_avd) from e                                                                                                   │
+│   1218 │   │   # We weren't given a device/AVD; we have to select from the list.                                                                                                 │
+│   1219 │   │   # If we're selecting from a list, there's always one last choice                                                                                                  │
+│   1220 │   │   choices["-"] = "Create a new Android emulator"                                                                                                                    │
+│                                                                                                                                                                                  │
+│ ╭──────────────────────────────────────────── locals ────────────────────────────────────────────╮                                                                               │
+│ │         choices = {}                                                                           │                                                                               │
+│ │    device_index = {}                                                                           │                                                                               │
+│ │   device_or_avd = '@beePhone-31'                                                               │                                                                               │
+│ │         id_type = 'emulator AVD'                                                               │                                                                               │
+│ │    running_avds = {}                                                                           │                                                                               │
+│ │ running_devices = {}                                                                           │                                                                               │
+│ │            self = <briefcase.integrations.android_sdk.AndroidSDK object at 0x000001FEBB69C1A0> │                                                                               │
+│ ╰────────────────────────────────────────────────────────────────────────────────────────────────╯                                                                               │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+InvalidDeviceError: Invalid device emulator AVD '@beePhone-31'
+           Collecting extra information for log... started                                                                                                            console.py:604
+                                                                                                                                                                      console.py:608
+           Extra information:                                                                                                                                         console.py:609
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\cmdline-tools\21.0\bin\sdkmanager.bat' --list_installed                 subprocess.py:845
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     C:\Users\domi1\Downloads\board_game_calculator                                                                                                  subprocess.py:845
+           >>> Environment Overrides:                                                                                                                              subprocess.py:845
+           >>>     ANDROID_HOME=C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                             subprocess.py:845
+           >>>     ANDROID_SDK_ROOT=C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                         subprocess.py:845
+           >>>     JAVA_HOME=C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\java17                                                                     subprocess.py:845
+[17:24:23] >>> Command Output:                                                                                                                                     subprocess.py:845
+           >>>     Loading package information...                                                                                                                  subprocess.py:845
+           >>>     Loading local repository...                                                                                                                     subprocess.py:845
+           >>>     [=========                              ] 25% Loading local repository...                                                                       subprocess.py:845
+           >>>     Installed packages:                                                                                                                             subprocess.py:845
+           >>>       Path                   | Version | Description                | Location                                                                      subprocess.py:845
+           >>>       -------                | ------- | -------                    | -------                                                                       subprocess.py:845
+           >>>       build-tools;36.0.0     | 36.0.0  | Android SDK Build-Tools 36 | build-tools\36.0.0                                                            subprocess.py:845
+           >>>       emulator               | 37.3.10 | Android Emulator           | emulator                                                                      subprocess.py:845
+           >>>       platform-tools         | 37.0.3  | Android SDK Platform-Tools | platform-tools                                                                subprocess.py:845
+           >>>       platforms;android-37.0 | 2       | Android SDK Platform 37.0  | platforms\android-37.0                                                        subprocess.py:845
+           >>>                                                                                                                                                     subprocess.py:845
+           >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+           Collecting extra information for log... done                                                                                                               console.py:604

@@ -1,0 +1,572 @@
+Date/Time:       2026-12-26 17:05:06 
+Command line:    C:\Users\domi1\AppData\Local\Programs\Python\Python313\Scripts\briefcase build android
+
+OS Release:      Windows 11
+OS Version:      10.0.26300
+Architecture:    AMD64
+Platform:        Windows-11-10.0.26300-SP0
+
+Python exe:      C:\Users\domi1\AppData\Local\Programs\Python\Python313\python.exe
+Python version:  3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]
+Virtual env:     False
+Conda env:       False
+
+Briefcase:       0.4.8
+Target platform: android
+Target format:   gradle
+
+Environment Variables:
+	3DVPATH=C:\AMD\Chipset_Software\Binaries\3D_V-Cache_Performance_Optimizer_Driver\
+	ACSETUPSVCPORT=23210
+	ALLUSERSPROFILE=C:\ProgramData
+	APPDATA=C:\Users\domi1\AppData\Roaming
+	COMMONPROGRAMFILES=C:\Program Files\Common Files
+	COMMONPROGRAMFILES(X86)=C:\Program Files (x86)\Common Files
+	COMMONPROGRAMW6432=C:\Program Files\Common Files
+	COMPUTERNAME=WHITENIGGER
+	COMSPEC=C:\WINDOWS\system32\cmd.exe
+	DRIVERDATA=C:\Windows\System32\Drivers\DriverData
+	ENABLELOG=INFO
+	HOMEDRIVE=C:
+	HOMEPATH=\Users\domi1
+	JD2_HOME=C:\Users\domi1\AppData\Local\JDownloader 2
+	LOCALAPPDATA=C:\Users\domi1\AppData\Local
+	LOGONSERVER=\\WHITENIGGER
+	NUMBER_OF_PROCESSORS=16
+	ONEDRIVE=C:\Users\domi1\OneDrive
+	OS=Windows_NT
+	PATH=C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\dotnet\;C:\Users\domi1\AppData\Local\Muse Hub\lib;C:\Program Files (x86)\Common Files\Propellerhead Software\ReWire\;C:\Program Files\Common Files\Propellerhead Software\ReWire\;C:\Program Files\Git\cmd;C:\Users\domi1\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\domi1\AppData\Local\Programs\Python\Python313\;C:\Users\domi1\AppData\Local\Programs\Python\Launcher\;C:\Users\domi1\AppData\Local\Microsoft\WindowsApps;C:\Users\domi1\.dotnet\tools;C:\Users\domi1\AppData\Local\Muse Hub\lib;C:\Users\domi1\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\domi1\AppData\Local\Python\bin;C:\Users\domi1\AppData\Local\GitHubDesktop\bin
+	PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC
+	PROCESSOR_ARCHITECTURE=AMD64
+	PROCESSOR_IDENTIFIER=AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+	PROCESSOR_LEVEL=25
+	PROCESSOR_REVISION=6102
+	PROGRAMDATA=C:\ProgramData
+	PROGRAMFILES=C:\Program Files
+	PROGRAMFILES(X86)=C:\Program Files (x86)
+	PROGRAMW6432=C:\Program Files
+	PROMPT=$P$G
+	PSMODULEPATH=C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+	PUBLIC=C:\Users\Public
+	RLSSVCPORT=22112
+	SESSIONNAME=Console
+	SYSTEMDRIVE=C:
+	SYSTEMROOT=C:\WINDOWS
+	TEMP=C:\Users\domi1\AppData\Local\Temp
+	TMP=C:\Users\domi1\AppData\Local\Temp
+	USERDOMAIN=WHITENIGGER
+	USERDOMAIN_ROAMINGPROFILE=WHITENIGGER
+	USERNAME=domi1
+	USERPROFILE=C:\Users\domi1
+	VBOX_HWVIRTEX_IGNORE_SVM_IN_USE=1
+	VBOX_MSI_INSTALL_PATH=C:\Program Files\Oracle\VirtualBox\
+	WINDIR=C:\WINDOWS
+	WSLENV=WT_SESSION:WT_PROFILE_ID:
+	WT_PROFILE_ID={0caa0dad-35be-5f56-a8ff-afceeeaa6101}
+	WT_SESSION=f3692e13-3c34-45df-95e1-4f8865f0abdf
+
+pyproject.toml:
+[build-system]
+requires = ["briefcase>=0.3.20"]
+build-backend = "briefcase.integrations setuptools"
+
+[tool.briefcase]
+project_name = "Board Game Calculator"
+bundle = "com.example"
+version = "0.1.0"
+url = "https://example.com/board-game-calculator"
+license = "MIT"
+author = "Your Name"
+author_email = "you@example.com"
+
+[tool.briefcase.app.boardgamecalculator]
+formal_name = "Board Game Calculator"
+description = "A four-player board game score calculator."
+long_description = "Track four players, enter round predictions and actual scores, and automatically calculate points."
+sources = ["src/boardgamecalculator"]
+requires = [
+    "toga>=0.5.3",
+]
+
+[tool.briefcase.app.boardgamecalculator.android]
+requires = [
+    "toga-android>=0.5.3",
+]
+
+Briefcase Log:
+[17:02:17]                                                                                                                                                            console.py:367
+           ********************************************************************************                                                                           console.py:367
+           **                  WARNING: Deprecated author configuration                  **                                                                           console.py:367
+           ********************************************************************************                                                                           console.py:367
+                                                                                                                                                                      console.py:367
+             The `author` and `author_email` settings have been deprecated in favour of a                                                                             console.py:367
+             PEP 621 formatted `authors` setting.                                                                                                                     console.py:367
+                                                                                                                                                                      console.py:367
+             Update your configuration to use `authors`:                                                                                                              console.py:367
+                                                                                                                                                                      console.py:367
+                 authors = [                                                                                                                                          console.py:367
+                     {name = "Your Name", email = "you@example.com"},                                                                                                 console.py:367
+                 ]                                                                                                                                                    console.py:367
+                                                                                                                                                                      console.py:367
+             See https://briefcase.beeware.org/en/latest/reference/configuration/#authors                                                                             console.py:367
+                                                                                                                                                                      console.py:367
+           ********************************************************************************                                                                           console.py:367
+                                                                                                                                                                      console.py:367
+           ********************************************************************************                                                                           console.py:367
+           **                       WARNING: Invalid project name                        **                                                                           console.py:367
+           ********************************************************************************                                                                           console.py:367
+                                                                                                                                                                      console.py:367
+             'Board Game Calculator' is not a valid PEP 621 project name and cannot be                                                                                console.py:367
+             normalized. Briefcase currently accepts invalid `project_name` values in the                                                                             console.py:367
+             `[tool.briefcase]` configuration, but this may become an error in a future                                                                               console.py:367
+             version.                                                                                                                                                 console.py:367
+                                                                                                                                                                      console.py:367
+             Update `project_name` to a valid PEP 621 project name.                                                                                                   console.py:367
+                                                                                                                                                                      console.py:367
+           ********************************************************************************                                                                           console.py:367
+           Using JDK at C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\java17                                                                                java.py:273
+           Using Android SDK at C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                            android_sdk.py:505
+           Python version is the same                                                                                                                                   base.py:1717
+           App template is the same                                                                                                                                     base.py:1743
+           Value for 'bundle' has not changed                                                                                                                           base.py:1765
+           Value for 'bundle_identifier' has not changed                                                                                                                base.py:1765
+           Value for 'version' has not changed                                                                                                                          base.py:1765
+           Value for 'android_manifest_application_extra_content' has not changed                                                                                       base.py:1765
+           Value for 'python_version' has not changed                                                                                                                   base.py:1765
+           Value for 'format' has not changed                                                                                                                           base.py:1765
+           Value for 'android_manifest_application_attrs_extra_content' has not changed                                                                                 base.py:1765
+           Value for 'android_manifest_activity_extra_content' has not changed                                                                                          base.py:1765
+           Value for 'target_os_version' has not changed                                                                                                                base.py:1765
+           Value for 'primary_text_color' has not changed                                                                                                               base.py:1765
+           Value for 'base_theme' has not changed                                                                                                                       base.py:1765
+           Value for 'module_name' has not changed                                                                                                                      base.py:1765
+           Value for 'android_manifest_extra_content' has not changed                                                                                                   base.py:1765
+           Value for 'package_name' has not changed                                                                                                                     base.py:1765
+           Value for 'safe_formal_name' has not changed                                                                                                                 base.py:1765
+           Value for 'formal_name' has not changed                                                                                                                      base.py:1765
+           Value for 'build_gradle_extra_content' has not changed                                                                                                       base.py:1765
+           Value for 'accent_color' has not changed                                                                                                                     base.py:1765
+           Value for 'primary_color' has not changed                                                                                                                    base.py:1765
+           Value for 'splash_background_color' has not changed                                                                                                          base.py:1765
+           Value for 'primary_color_dark' has not changed                                                                                                               base.py:1765
+           Value for 'app_name' has not changed                                                                                                                         base.py:1765
+           Value for 'version_code' has not changed                                                                                                                     base.py:1765
+           Value for 'min_os_version' has not changed                                                                                                                   base.py:1765
+           Value for 'android_manifest_attrs_extra_content' has not changed                                                                                             base.py:1765
+           Value for 'android_manifest_activity_attrs_extra_content' has not changed                                                                                    base.py:1765
+           Value for 'features' has not changed                                                                                                                         base.py:1765
+           Value for 'build_gradle_dependencies' has not changed                                                                                                        base.py:1765
+           Value for 'permissions' has not changed                                                                                                                      base.py:1765
+           Value for 'ndk' has not changed                                                                                                                              base.py:1765
+                                                                                                                                                                       gradle.py:364
+           [boardgamecalculator] Updating app metadata...                                                                                                              gradle.py:364
+           Setting main module... started                                                                                                                              gradle.py:329
+           Setting main module... done                                                                                                                                 gradle.py:329
+           Setting packages to extract... started                                                                                                                      gradle.py:341
+           Setting packages to extract... done                                                                                                                         gradle.py:341
+                                                                                                                                                                       gradle.py:367
+           [boardgamecalculator] Building Android APK...                                                                                                               gradle.py:367
+           Building... started                                                                                                                                         gradle.py:368
+           Downloading the Android emulator...                                                                                                                    android_sdk.py:782
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\cmdline-tools\21.0\bin\sdkmanager.bat' platform-tools emulator          subprocess.py:845
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     C:\Users\domi1\Downloads\board_game_calculator                                                                                                  subprocess.py:845
+           >>> Environment Overrides:                                                                                                                              subprocess.py:845
+           >>>     ANDROID_HOME=C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                             subprocess.py:845
+           >>>     ANDROID_SDK_ROOT=C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                         subprocess.py:845
+           >>>     JAVA_HOME=C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\java17                                                                     subprocess.py:845
+[17:03:04] >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\domi1\Downloads\board_game_calculator\build\boardgamecalculator\android\gradle\gradlew.bat' --console plain assembleDebug             subprocess.py:845
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     C:\Users\domi1\Downloads\board_game_calculator\build\boardgamecalculator\android\gradle                                                         subprocess.py:845
+           >>> Environment Overrides:                                                                                                                              subprocess.py:845
+           >>>     ANDROID_HOME=C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                             subprocess.py:845
+           >>>     ANDROID_SDK_ROOT=C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                         subprocess.py:845
+           >>>     JAVA_HOME=C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\java17                                                                     subprocess.py:845
+           Downloading https://services.gradle.org/distributions/gradle-9.5.0-bin.zip                                                                              subprocess.py:196
+[17:03:18] .....................................................................................................................................                   subprocess.py:196
+           Unzipping C:\Users\domi1\.gradle\wrapper\dists\gradle-9.5.0-bin\bvnork1r7n8i6kp5cnkibsc9q\gradle-9.5.0-bin.zip to                                       subprocess.py:196
+           C:\Users\domi1\.gradle\wrapper\dists\gradle-9.5.0-bin\bvnork1r7n8i6kp5cnkibsc9q                                                                                          
+[17:03:24] Starting a Gradle Daemon (subsequent builds will be faster)                                                                                             subprocess.py:196
+[17:03:30] Calculating task graph as no cached configuration is available for tasks: assembleDebug                                                                 subprocess.py:196
+[17:04:04] Checking the license for package Android SDK Build-Tools 36 in C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\licenses          subprocess.py:196
+           License for package Android SDK Build-Tools 36 accepted.                                                                                                subprocess.py:196
+           Preparing "Install Android SDK Build-Tools 36 v.36.0.0".                                                                                                subprocess.py:196
+[17:04:10] "Install Android SDK Build-Tools 36 v.36.0.0" ready.                                                                                                    subprocess.py:196
+           Installing Android SDK Build-Tools 36 in C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\build-tools\36.0.0                      subprocess.py:196
+           "Install Android SDK Build-Tools 36 v.36.0.0" complete.                                                                                                 subprocess.py:196
+           "Install Android SDK Build-Tools 36 v.36.0.0" finished.                                                                                                 subprocess.py:196
+           Checking the license for package Android SDK Platform 37.0 in C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\licenses           subprocess.py:196
+           License for package Android SDK Platform 37.0 accepted.                                                                                                 subprocess.py:196
+           Preparing "Install Android SDK Platform 37.0 (revision 2)".                                                                                             subprocess.py:196
+[17:04:23] "Install Android SDK Platform 37.0 (revision 2)" ready.                                                                                                 subprocess.py:196
+           Installing Android SDK Platform 37.0 in C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\platforms\android-37.0                   subprocess.py:196
+           "Install Android SDK Platform 37.0 (revision 2)" complete.                                                                                              subprocess.py:196
+           "Install Android SDK Platform 37.0 (revision 2)" finished.                                                                                              subprocess.py:196
+[17:04:52] [=========                              ] 25%                                                                                                           subprocess.py:196
+           > Task :app:generateDebugAssets UP-TO-DATE                                                                                                              subprocess.py:196
+           > Task :app:preBuild UP-TO-DATE                                                                                                                         subprocess.py:196
+           > Task :app:preDebugBuild UP-TO-DATE                                                                                                                    subprocess.py:196
+           > Task :app:mergeDebugNativeDebugMetadata NO-SOURCE                                                                                                     subprocess.py:196
+           > Task :app:writeDebugAppMetadata                                                                                                                       subprocess.py:196
+           > Task :app:createDebugCompatibleScreenManifests                                                                                                        subprocess.py:196
+           > Task :app:writeDebugSigningConfigVersions                                                                                                             subprocess.py:196
+           > Task :app:mapDebugSourceSetPaths                                                                                                                      subprocess.py:196
+           > Task :app:extractDeepLinksDebug                                                                                                                       subprocess.py:196
+           > Task :app:generateDebugResources                                                                                                                      subprocess.py:196
+           > Task :app:javaPreCompileDebug                                                                                                                         subprocess.py:196
+           > Task :app:findDebugPythonCommand                                                                                                                      subprocess.py:196
+           > Task :app:packageDebugResources                                                                                                                       subprocess.py:196
+[17:04:53] > Task :app:generateDebugPythonJniLibs                                                                                                                  subprocess.py:196
+           > Task :app:mergeDebugJniLibFolders                                                                                                                     subprocess.py:196
+[17:04:54] > Task :app:generateDebugPythonMiscAssets                                                                                                               subprocess.py:196
+[17:04:55] > Task :app:desugarDebugFileDependencies                                                                                                                subprocess.py:196
+           > Task :app:generateDebugGlobalSynthetics                                                                                                               subprocess.py:196
+           > Task :app:validateSigningDebug                                                                                                                        subprocess.py:196
+           > Task :app:processDebugNavigationResources                                                                                                             subprocess.py:196
+           > Task :app:checkDebugAarMetadata                                                                                                                       subprocess.py:196
+           > Task :app:compileDebugNavigationResources                                                                                                             subprocess.py:196
+           > Task :app:checkDebugDuplicateClasses                                                                                                                  subprocess.py:196
+[17:04:56] > Task :app:processDebugMainManifest                                                                                                                    subprocess.py:196
+           > Task :app:parseDebugLocalResources                                                                                                                    subprocess.py:196
+           > Task :app:mergeDebugNativeLibs                                                                                                                        subprocess.py:196
+           > Task :app:processDebugManifest                                                                                                                        subprocess.py:196
+[17:04:57] > Task :app:generateDebugRFile                                                                                                                          subprocess.py:196
+           > Task :app:mergeLibDexDebug                                                                                                                            subprocess.py:196
+           > Task :app:processDebugManifestForPackage                                                                                                              subprocess.py:196
+                                                                                                                                                                   subprocess.py:196
+           > Task :app:stripDebugDebugSymbols                                                                                                                      subprocess.py:196
+           Unable to strip the following libraries, packaging them as they are: libchaquopy_java.so, libcrypto_chaquopy.so, libcrypto_python.so, libpython3.13.so, subprocess.py:196
+           libpython3.so, libsqlite3_chaquopy.so, libsqlite3_python.so, libssl_chaquopy.so, libssl_python.so. Run with --info option to learn more.                                 
+[17:04:58]                                                                                                                                                         subprocess.py:196
+           > Task :app:mergeDebugResources                                                                                                                         subprocess.py:196
+[17:05:02] > Task :app:extractDebugPythonBuildPackages                                                                                                             subprocess.py:196
+           > Task :app:mergeDebugPythonSources                                                                                                                     subprocess.py:196
+           > Task :app:generateDebugPythonSourceAssets                                                                                                             subprocess.py:196
+           > Task :app:processDebugResources FAILED                                                                                                                subprocess.py:196
+[17:05:03] > Task :app:mergeExtDexDebug                                                                                                                            subprocess.py:196
+[17:05:04]                                                                                                                                                         subprocess.py:196
+           > Task :app:installDebugPythonRequirements                                                                                                              subprocess.py:196
+           Chaquopy: Installing for arm64-v8a                                                                                                                      subprocess.py:196
+           Looking in indexes: https://pypi.org/simple, https://chaquo.com/pypi-13.1                                                                               subprocess.py:196
+           Collecting toga>=0.5.3 (from -r requirements.txt (line 2))                                                                                              subprocess.py:196
+             Using cached toga-0.6.0-py3-none-any.whl.metadata (4.3 kB)                                                                                            subprocess.py:196
+           Collecting toga-android>=0.5.3 (from -r requirements.txt (line 3))                                                                                      subprocess.py:196
+             Downloading toga_android-0.6.0-py3-none-any.whl.metadata (3.3 kB)                                                                                     subprocess.py:196
+           Collecting toga-core==0.6.0 (from toga-android>=0.5.3->-r requirements.txt (line 3))                                                                    subprocess.py:196
+             Using cached toga_core-0.6.0-py3-none-any.whl.metadata (4.0 kB)                                                                                       subprocess.py:196
+           Collecting travertino==0.6.0 (from toga-core==0.6.0->toga-android>=0.5.3->-r requirements.txt (line 3))                                                 subprocess.py:196
+             Using cached travertino-0.6.0-py3-none-any.whl.metadata (3.0 kB)                                                                                      subprocess.py:196
+           Using cached toga-0.6.0-py3-none-any.whl (3.4 kB)                                                                                                       subprocess.py:196
+           Downloading toga_android-0.6.0-py3-none-any.whl (80 kB)                                                                                                 subprocess.py:196
+           Using cached toga_core-0.6.0-py3-none-any.whl (159 kB)                                                                                                  subprocess.py:196
+           Using cached travertino-0.6.0-py3-none-any.whl (23 kB)                                                                                                  subprocess.py:196
+           Installing collected packages: travertino, toga-core, toga-android, toga                                                                                subprocess.py:196
+                                                                                                                                                                   subprocess.py:196
+           Successfully installed toga-0.6.0 toga-android-0.6.0 toga-core-0.6.0 travertino-0.6.0                                                                   subprocess.py:196
+                                                                                                                                                                   subprocess.py:196
+           Chaquopy: Installing for x86_64                                                                                                                         subprocess.py:196
+[17:05:05]                                                                                                                                                         subprocess.py:196
+           [Incubating] Problems report is available at:                                                                                                           subprocess.py:196
+           file:///C:/Users/domi1/Downloads/board_game_calculator/build/boardgamecalculator/android/gradle/build/reports/problems/problems-report.html                              
+                                                                                                                                                                   subprocess.py:196
+           FAILURE: Build failed with an exception.                                                                                                                subprocess.py:196
+                                                                                                                                                                   subprocess.py:196
+           * What went wrong:                                                                                                                                      subprocess.py:196
+           Execution failed for task ':app:processDebugResources' (registered by plugin 'com.android.internal.application').                                       subprocess.py:196
+           > A failure occurred while executing com.android.build.gradle.internal.res.LinkApplicationAndroidResourcesTask$TaskAction                               subprocess.py:196
+              > Android resource linking failed                                                                                                                    subprocess.py:196
+                com.example.boardgamecalculator.app-mergeDebugResources-20:/values/values.xml:328: error: style attribute 'attr/colorOnPrimary (aka                subprocess.py:196
+           com.example.boardgamecalculator:attr/colorOnPrimary)' not found.                                                                                                         
+                error: failed linking references.                                                                                                                  subprocess.py:196
+                                                                                                                                                                   subprocess.py:196
+                                                                                                                                                                   subprocess.py:196
+           * Try:                                                                                                                                                  subprocess.py:196
+           > Run with --stacktrace option to get the stack trace.                                                                                                  subprocess.py:196
+           > Run with --info or --debug option to get more log output.                                                                                             subprocess.py:196
+           > Run with --scan to get full insights from a Build Scan (powered by Develocity).                                                                       subprocess.py:196
+           > Get more help at https://help.gradle.org.                                                                                                             subprocess.py:196
+                                                                                                                                                                   subprocess.py:196
+           Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.                                                              subprocess.py:196
+                                                                                                                                                                   subprocess.py:196
+           You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.               subprocess.py:196
+                                                                                                                                                                   subprocess.py:196
+           For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle           subprocess.py:196
+           documentation.                                                                                                                                                           
+                                                                                                                                                                   subprocess.py:196
+           BUILD FAILED in 2m                                                                                                                                      subprocess.py:196
+           34 actionable tasks: 34 executed                                                                                                                        subprocess.py:196
+           Configuration cache entry stored.                                                                                                                       subprocess.py:196
+           >>> Return code: 1                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+           Building... errored                                                                                                                                         gradle.py:368
+                                                                                                                                                                      __main__.py:42
+           Error while building project.                                                                                                                              __main__.py:43
+           Saving log... started                                                                                                                                      console.py:566
+
+Main thread traceback:
+╭─────────────────────────────────────────────────────────────────────── Traceback (most recent call last) ────────────────────────────────────────────────────────────────────────╮
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\platforms\android\gradle.py:370 in build_app                                                  │
+│                                                                                                                                                                                  │
+│   367 │   │   self.console.info("Building Android APK...", prefix=app.app_name)                                                                                                  │
+│   368 │   │   with self.console.wait_bar("Building..."):                                                                                                                         │
+│   369 │   │   │   try:                                                                                                                                                           │
+│ ❱ 370 │   │   │   │   self.run_gradle(app, ["assembleDebug"])                                                                                                                    │
+│   371 │   │   │   except subprocess.CalledProcessError as e:                                                                                                                     │
+│   372 │   │   │   │   raise BriefcaseCommandError("Error while building project.") from e                                                                                        │
+│   373                                                                                                                                                                            │
+│                                                                                                                                                                                  │
+│ ╭─────────────────────────────────────────── locals ────────────────────────────────────────────╮                                                                                │
+│ │    app = <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>                          │                                                                                │
+│ │ kwargs = {}                                                                                   │                                                                                │
+│ │   self = <briefcase.platforms.android.gradle.GradleBuildCommand object at 0x000001A122F1B8C0> │                                                                                │
+│ ╰───────────────────────────────────────────────────────────────────────────────────────────────╯                                                                                │
+│                                                                                                                                                                                  │
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\platforms\android\gradle.py:136 in run_gradle                                                 │
+│                                                                                                                                                                                  │
+│   133 │   │   self.tools.android_sdk.verify_emulator()                                                                                                                           │
+│   134 │   │                                                                                                                                                                      │
+│   135 │   │   gradlew = "gradlew.bat" if self.tools.host_os == "Windows" else "gradlew"                                                                                          │
+│ ❱ 136 │   │   self.tools.subprocess.run(                                                                                                                                         │
+│   137 │   │   │   # Windows needs the full path to `gradlew`; macOS & Linux can find it                                                                                          │
+│   138 │   │   │   # via `./gradlew`. For simplicity of implementation, we always provide                                                                                         │
+│   139 │   │   │   # the full path.                                                                                                                                               │
+│                                                                                                                                                                                  │
+│ ╭──────────────────────────────────────────── locals ────────────────────────────────────────────╮                                                                               │
+│ │     app = <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>                          │                                                                               │
+│ │    args = ['assembleDebug']                                                                    │                                                                               │
+│ │ gradlew = 'gradlew.bat'                                                                        │                                                                               │
+│ │    self = <briefcase.platforms.android.gradle.GradleBuildCommand object at 0x000001A122F1B8C0> │                                                                               │
+│ ╰────────────────────────────────────────────────────────────────────────────────────────────────╯                                                                               │
+│                                                                                                                                                                                  │
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\integrations\subprocess.py:143 in inner                                                       │
+│                                                                                                                                                                                  │
+│   140 │   │   # Run subprocess command with or without console control                                                                                                           │
+│   141 │   │   if remove_dynamic_elements:                                                                                                                                        │
+│   142 │   │   │   with sub.tools.console.release_console_control():                                                                                                              │
+│ ❱ 143 │   │   │   │   return sub_method(sub, args, *wrapped_args, **wrapped_kwargs)                                                                                              │
+│   144 │   │   else:                                                                                                                                                              │
+│   145 │   │   │   return sub_method(sub, args, *wrapped_args, **wrapped_kwargs)                                                                                                  │
+│   146                                                                                                                                                                            │
+│                                                                                                                                                                                  │
+│ ╭───────────────────────────────────────────────────────────────────── locals ──────────────────────────────────────────────────────────────────────╮                            │
+│ │                    args = [                                                                                                                       │                            │
+│ │                           │   WindowsPath('C:/Users/domi1/Downloads/board_game_calculator/build/boardgamecalculator/android/gradle/gradlew.bat'), │                            │
+│ │                           │   '--console',                                                                                                        │                            │
+│ │                           │   'plain',                                                                                                            │                            │
+│ │                           │   'assembleDebug'                                                                                                     │                            │
+│ │                           ]                                                                                                                       │                            │
+│ │              executable = 'C:\\Users\\domi1\\Downloads\\board_game_calculator\\build\\boardgamecalculator\\android'+19                            │                            │
+│ │ remove_dynamic_elements = True                                                                                                                    │                            │
+│ │                     sub = <briefcase.integrations.subprocess.Subprocess object at 0x000001A12302C980>                                             │                            │
+│ │            wrapped_args = ()                                                                                                                      │                            │
+│ │          wrapped_kwargs = {                                                                                                                       │                            │
+│ │                           │   'env': {                                                                                                            │                            │
+│ │                           │   │   'ANDROID_HOME': 'C:\\Users\\domi1\\AppData\\Local\\BeeWare\\briefcase\\Cache\\tools\\android_sdk',              │                            │
+│ │                           │   │   'ANDROID_SDK_ROOT': 'C:\\Users\\domi1\\AppData\\Local\\BeeWare\\briefcase\\Cache\\tools\\android_sdk',          │                            │
+│ │                           │   │   'JAVA_HOME': 'C:\\Users\\domi1\\AppData\\Local\\BeeWare\\briefcase\\Cache\\tools\\java17'                       │                            │
+│ │                           │   },                                                                                                                  │                            │
+│ │                           │   'cwd': WindowsPath('C:/Users/domi1/Downloads/board_game_calculator/build/boardgamecalculator/android/gradle'),      │                            │
+│ │                           │   'check': True,                                                                                                      │                            │
+│ │                           │   'encoding': 'CP1252'                                                                                                │                            │
+│ │                           }                                                                                                                       │                            │
+│ ╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯                            │
+│                                                                                                                                                                                  │
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\integrations\subprocess.py:544 in run                                                         │
+│                                                                                                                                                                                  │
+│   541 │   │   # caller sets stream_output=False, then ensure_console_is_safe() will                                                                                              │
+│   542 │   │   # disable any dynamic console elements while the command runs.                                                                                                     │
+│   543 │   │   if stream_output:                                                                                                                                                  │
+│ ❱ 544 │   │   │   return self._run_and_stream_output(args, filter_func=filter_func, **kwargs)                                                                                    │
+│   545 │   │                                                                                                                                                                      │
+│   546 │   │   # Can't filter non-streamed output.                                                                                                                                │
+│   547 │   │   if filter_func:                                                                                                                                                    │
+│                                                                                                                                                                                  │
+│ ╭────────────────────────────────────────────────────────────────────────────────── locals ───────────────────────────────────────────────────────────────────────────────────╮  │
+│ │          args = [WindowsPath('C:/Users/domi1/Downloads/board_game_calculator/build/boardgamecalculator/android/gradle/gradlew.bat'), '--console', 'plain', 'assembleDebug'] │  │
+│ │   filter_func = None                                                                                                                                                        │  │
+│ │        kwargs = {                                                                                                                                                           │  │
+│ │                 │   'env': {                                                                                                                                                │  │
+│ │                 │   │   'ANDROID_HOME': 'C:\\Users\\domi1\\AppData\\Local\\BeeWare\\briefcase\\Cache\\tools\\android_sdk',                                                  │  │
+│ │                 │   │   'ANDROID_SDK_ROOT': 'C:\\Users\\domi1\\AppData\\Local\\BeeWare\\briefcase\\Cache\\tools\\android_sdk',                                              │  │
+│ │                 │   │   'JAVA_HOME': 'C:\\Users\\domi1\\AppData\\Local\\BeeWare\\briefcase\\Cache\\tools\\java17'                                                           │  │
+│ │                 │   },                                                                                                                                                      │  │
+│ │                 │   'cwd': WindowsPath('C:/Users/domi1/Downloads/board_game_calculator/build/boardgamecalculator/android/gradle'),                                          │  │
+│ │                 │   'check': True,                                                                                                                                          │  │
+│ │                 │   'encoding': 'CP1252'                                                                                                                                    │  │
+│ │                 }                                                                                                                                                           │  │
+│ │          self = <briefcase.integrations.subprocess.Subprocess object at 0x000001A12302C980>                                                                                 │  │
+│ │ stream_output = True                                                                                                                                                        │  │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯  │
+│                                                                                                                                                                                  │
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\integrations\subprocess.py:622 in _run_and_stream_output                                      │
+│                                                                                                                                                                                  │
+│   619 │   │   self._log_return_code(return_code)                                                                                                                                 │
+│   620 │   │                                                                                                                                                                      │
+│   621 │   │   if check and return_code:                                                                                                                                          │
+│ ❱ 622 │   │   │   raise subprocess.CalledProcessError(return_code, args, stderr=stderr)                                                                                          │
+│   623 │   │                                                                                                                                                                      │
+│   624 │   │   return subprocess.CompletedProcess(args, return_code, stderr=stderr)                                                                                               │
+│   625                                                                                                                                                                            │
+│                                                                                                                                                                                  │
+│ ╭───────────────────────────────────────────────────────────────────────────────── locals ──────────────────────────────────────────────────────────────────────────────────╮    │
+│ │        args = [WindowsPath('C:/Users/domi1/Downloads/board_game_calculator/build/boardgamecalculator/android/gradle/gradlew.bat'), '--console', 'plain', 'assembleDebug'] │    │
+│ │       check = True                                                                                                                                                        │    │
+│ │ filter_func = None                                                                                                                                                        │    │
+│ │      kwargs = {                                                                                                                                                           │    │
+│ │               │   'env': {                                                                                                                                                │    │
+│ │               │   │   'ANDROID_HOME': 'C:\\Users\\domi1\\AppData\\Local\\BeeWare\\briefcase\\Cache\\tools\\android_sdk',                                                  │    │
+│ │               │   │   'ANDROID_SDK_ROOT': 'C:\\Users\\domi1\\AppData\\Local\\BeeWare\\briefcase\\Cache\\tools\\android_sdk',                                              │    │
+│ │               │   │   'JAVA_HOME': 'C:\\Users\\domi1\\AppData\\Local\\BeeWare\\briefcase\\Cache\\tools\\java17'                                                           │    │
+│ │               │   },                                                                                                                                                      │    │
+│ │               │   'cwd': WindowsPath('C:/Users/domi1/Downloads/board_game_calculator/build/boardgamecalculator/android/gradle'),                                          │    │
+│ │               │   'encoding': 'CP1252',                                                                                                                                   │    │
+│ │               │   'stdout': -1,                                                                                                                                           │    │
+│ │               │   'stderr': -2,                                                                                                                                           │    │
+│ │               │   'bufsize': 1                                                                                                                                            │    │
+│ │               }                                                                                                                                                           │    │
+│ │     process = <Popen: returncode: 1 args: ['C:\\Users\\domi1\\Downloads\\board_game_calcul...>                                                                            │    │
+│ │ return_code = 1                                                                                                                                                           │    │
+│ │        self = <briefcase.integrations.subprocess.Subprocess object at 0x000001A12302C980>                                                                                 │    │
+│ │      stderr = None                                                                                                                                                        │    │
+│ ╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯    │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+CalledProcessError: Command '[WindowsPath('C:/Users/domi1/Downloads/board_game_calculator/build/boardgamecalculator/android/gradle/gradlew.bat'), '--console', 'plain', 'assembleDebug']' returned non-zero exit status 1.
+
+The above exception was the direct cause of the following exception:
+
+╭─────────────────────────────────────────────────────────────────────── Traceback (most recent call last) ────────────────────────────────────────────────────────────────────────╮
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\__main__.py:27 in main                                                                        │
+│                                                                                                                                                                                  │
+│   24 │   │   │   Path.cwd() / "pyproject.toml",                                                                                                                                  │
+│   25 │   │   │   overrides=overrides,                                                                                                                                            │
+│   26 │   │   )                                                                                                                                                                   │
+│ ❱ 27 │   │   command(**options)                                                                                                                                                  │
+│   28 │   except HelpText as e:                                                                                                                                                   │
+│   29 │   │   console.info()                                                                                                                                                      │
+│   30 │   │   console.info(str(e))                                                                                                                                                │
+│                                                                                                                                                                                  │
+│ ╭─────────────────────────────────────────────── locals ───────────────────────────────────────────────╮                                                                         │
+│ │       command = <briefcase.platforms.android.gradle.GradleBuildCommand object at 0x000001A122F1B8C0> │                                                                         │
+│ │       console = <briefcase.console.Console object at 0x000001A11F96B380>                             │                                                                         │
+│ │             e = BriefcaseCommandError('Error while building project.')                               │                                                                         │
+│ │ extra_cmdline = []                                                                                   │                                                                         │
+│ │       options = {                                                                                    │                                                                         │
+│ │                 │   'update': False,                                                                 │                                                                         │
+│ │                 │   'update_requirements': False,                                                    │                                                                         │
+│ │                 │   'update_support': False,                                                         │                                                                         │
+│ │                 │   'update_stub': False,                                                            │                                                                         │
+│ │                 │   'update_resources': False,                                                       │                                                                         │
+│ │                 │   'no_update': False,                                                              │                                                                         │
+│ │                 │   'test_mode': False,                                                              │                                                                         │
+│ │                 │   'debugger': None                                                                 │                                                                         │
+│ │                 }                                                                                    │                                                                         │
+│ │     overrides = {}                                                                                   │                                                                         │
+│ │        result = 200                                                                                  │                                                                         │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────────────╯                                                                         │
+│                                                                                                                                                                                  │
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\commands\build.py:167 in __call__                                                             │
+│                                                                                                                                                                                  │
+│   164 │   │                                                                                                                                                                      │
+│   165 │   │   state = None                                                                                                                                                       │
+│   166 │   │   for _, app_obj in sorted(finalized_apps.items()):                                                                                                                  │
+│ ❱ 167 │   │   │   state = self._build_app(                                                                                                                                       │
+│   168 │   │   │   │   app_obj,                                                                                                                                                   │
+│   169 │   │   │   │   recreate=recreate,                                                                                                                                         │
+│   170 │   │   │   │   update=update,                                                                                                                                             │
+│                                                                                                                                                                                  │
+│ ╭────────────────────────────────────────────────── locals ──────────────────────────────────────────────────╮                                                                   │
+│ │                   _ = 'boardgamecalculator'                                                                │                                                                   │
+│ │                 app = None                                                                                 │                                                                   │
+│ │            app_name = None                                                                                 │                                                                   │
+│ │             app_obj = <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>                          │                                                                   │
+│ │       apps_to_build = {'boardgamecalculator': <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>} │                                                                   │
+│ │            debugger = None                                                                                 │                                                                   │
+│ │      finalized_apps = {'boardgamecalculator': <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>} │                                                                   │
+│ │           no_update = False                                                                                │                                                                   │
+│ │             options = {}                                                                                   │                                                                   │
+│ │            recreate = None                                                                                 │                                                                   │
+│ │                self = <briefcase.platforms.android.gradle.GradleBuildCommand object at 0x000001A122F1B8C0> │                                                                   │
+│ │               state = None                                                                                 │                                                                   │
+│ │           test_mode = False                                                                                │                                                                   │
+│ │              update = False                                                                                │                                                                   │
+│ │ update_requirements = False                                                                                │                                                                   │
+│ │    update_resources = False                                                                                │                                                                   │
+│ │         update_stub = False                                                                                │                                                                   │
+│ │      update_support = False                                                                                │                                                                   │
+│ ╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯                                                                   │
+│                                                                                                                                                                                  │
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\commands\build.py:105 in _build_app                                                           │
+│                                                                                                                                                                                  │
+│   102 │   │                                                                                                                                                                      │
+│   103 │   │   self.verify_app(app)                                                                                                                                               │
+│   104 │   │                                                                                                                                                                      │
+│ ❱ 105 │   │   state = self.build_app(app, **full_options(state, options))                                                                                                        │
+│   106 │   │                                                                                                                                                                      │
+│   107 │   │   qualifier = " (test mode)" if app.test_mode else ""                                                                                                                │
+│   108 │   │   qualifier += " (debug mode)" if app.debugger else ""                                                                                                               │
+│                                                                                                                                                                                  │
+│ ╭────────────────────────────────────────────────── locals ──────────────────────────────────────────────────╮                                                                   │
+│ │                 app = <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>                          │                                                                   │
+│ │        needs_create = False                                                                                │                                                                   │
+│ │           no_update = False                                                                                │                                                                   │
+│ │             options = {}                                                                                   │                                                                   │
+│ │            recreate = False                                                                                │                                                                   │
+│ │                self = <briefcase.platforms.android.gradle.GradleBuildCommand object at 0x000001A122F1B8C0> │                                                                   │
+│ │               state = None                                                                                 │                                                                   │
+│ │              update = False                                                                                │                                                                   │
+│ │ update_requirements = False                                                                                │                                                                   │
+│ │    update_resources = False                                                                                │                                                                   │
+│ │         update_stub = False                                                                                │                                                                   │
+│ │      update_support = False                                                                                │                                                                   │
+│ ╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯                                                                   │
+│                                                                                                                                                                                  │
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\platforms\android\gradle.py:372 in build_app                                                  │
+│                                                                                                                                                                                  │
+│   369 │   │   │   try:                                                                                                                                                           │
+│   370 │   │   │   │   self.run_gradle(app, ["assembleDebug"])                                                                                                                    │
+│   371 │   │   │   except subprocess.CalledProcessError as e:                                                                                                                     │
+│ ❱ 372 │   │   │   │   raise BriefcaseCommandError("Error while building project.") from e                                                                                        │
+│   373                                                                                                                                                                            │
+│   374                                                                                                                                                                            │
+│   375 class GradleRunCommand(GradleMixin, RunCommand):                                                                                                                           │
+│                                                                                                                                                                                  │
+│ ╭─────────────────────────────────────────── locals ────────────────────────────────────────────╮                                                                                │
+│ │    app = <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>                          │                                                                                │
+│ │ kwargs = {}                                                                                   │                                                                                │
+│ │   self = <briefcase.platforms.android.gradle.GradleBuildCommand object at 0x000001A122F1B8C0> │                                                                                │
+│ ╰───────────────────────────────────────────────────────────────────────────────────────────────╯                                                                                │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+BriefcaseCommandError: Error while building project.
+           Collecting extra information for log... started                                                                                                            console.py:604
+                                                                                                                                                                      console.py:608
+           Extra information:                                                                                                                                         console.py:609
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk\cmdline-tools\21.0\bin\sdkmanager.bat' --list_installed                 subprocess.py:845
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     C:\Users\domi1\Downloads\board_game_calculator                                                                                                  subprocess.py:845
+           >>> Environment Overrides:                                                                                                                              subprocess.py:845
+           >>>     ANDROID_HOME=C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                             subprocess.py:845
+           >>>     ANDROID_SDK_ROOT=C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\android_sdk                                                         subprocess.py:845
+           >>>     JAVA_HOME=C:\Users\domi1\AppData\Local\BeeWare\briefcase\Cache\tools\java17                                                                     subprocess.py:845
+[17:05:06] >>> Command Output:                                                                                                                                     subprocess.py:845
+           >>>     Loading package information...                                                                                                                  subprocess.py:845
+           >>>     Loading local repository...                                                                                                                     subprocess.py:845
+           >>>     [=========                              ] 25% Loading local repository...                                                                       subprocess.py:845
+           >>>     Installed packages:                                                                                                                             subprocess.py:845
+           >>>       Path                   | Version | Description                | Location                                                                      subprocess.py:845
+           >>>       -------                | ------- | -------                    | -------                                                                       subprocess.py:845
+           >>>       build-tools;36.0.0     | 36.0.0  | Android SDK Build-Tools 36 | build-tools\36.0.0                                                            subprocess.py:845
+           >>>       emulator               | 37.3.10 | Android Emulator           | emulator                                                                      subprocess.py:845
+           >>>       platform-tools         | 37.0.3  | Android SDK Platform-Tools | platform-tools                                                                subprocess.py:845
+           >>>       platforms;android-37.0 | 2       | Android SDK Platform 37.0  | platforms\android-37.0                                                        subprocess.py:845
+           >>>                                                                                                                                                     subprocess.py:845
+           >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+           Collecting extra information for log... done                                                                                                               console.py:604

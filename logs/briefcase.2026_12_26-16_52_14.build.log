@@ -1,0 +1,401 @@
+Date/Time:       2026-12-26 16:52:15 
+Command line:    C:\Users\domi1\AppData\Local\Programs\Python\Python313\Scripts\briefcase build
+
+OS Release:      Windows 11
+OS Version:      10.0.26300
+Architecture:    AMD64
+Platform:        Windows-11-10.0.26300-SP0
+
+Python exe:      C:\Users\domi1\AppData\Local\Programs\Python\Python313\python.exe
+Python version:  3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]
+Virtual env:     False
+Conda env:       False
+
+Briefcase:       0.4.8
+Target platform: windows
+Target format:   app
+
+Environment Variables:
+	3DVPATH=C:\AMD\Chipset_Software\Binaries\3D_V-Cache_Performance_Optimizer_Driver\
+	ACSETUPSVCPORT=23210
+	ALLUSERSPROFILE=C:\ProgramData
+	APPDATA=C:\Users\domi1\AppData\Roaming
+	COMMONPROGRAMFILES=C:\Program Files\Common Files
+	COMMONPROGRAMFILES(X86)=C:\Program Files (x86)\Common Files
+	COMMONPROGRAMW6432=C:\Program Files\Common Files
+	COMPUTERNAME=WHITENIGGER
+	COMSPEC=C:\WINDOWS\system32\cmd.exe
+	DRIVERDATA=C:\Windows\System32\Drivers\DriverData
+	ENABLELOG=INFO
+	HOMEDRIVE=C:
+	HOMEPATH=\Users\domi1
+	JD2_HOME=C:\Users\domi1\AppData\Local\JDownloader 2
+	LOCALAPPDATA=C:\Users\domi1\AppData\Local
+	LOGONSERVER=\\WHITENIGGER
+	NUMBER_OF_PROCESSORS=16
+	ONEDRIVE=C:\Users\domi1\OneDrive
+	OS=Windows_NT
+	PATH=C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\dotnet\;C:\Users\domi1\AppData\Local\Muse Hub\lib;C:\Program Files (x86)\Common Files\Propellerhead Software\ReWire\;C:\Program Files\Common Files\Propellerhead Software\ReWire\;C:\Program Files\Git\cmd;C:\Users\domi1\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\domi1\AppData\Local\Programs\Python\Python313\;C:\Users\domi1\AppData\Local\Programs\Python\Launcher\;C:\Users\domi1\AppData\Local\Microsoft\WindowsApps;C:\Users\domi1\.dotnet\tools;C:\Users\domi1\AppData\Local\Muse Hub\lib;C:\Users\domi1\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\domi1\AppData\Local\Python\bin;C:\Users\domi1\AppData\Local\GitHubDesktop\bin
+	PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC
+	PROCESSOR_ARCHITECTURE=AMD64
+	PROCESSOR_IDENTIFIER=AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+	PROCESSOR_LEVEL=25
+	PROCESSOR_REVISION=6102
+	PROGRAMDATA=C:\ProgramData
+	PROGRAMFILES=C:\Program Files
+	PROGRAMFILES(X86)=C:\Program Files (x86)
+	PROGRAMW6432=C:\Program Files
+	PROMPT=$P$G
+	PSMODULEPATH=C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+	PUBLIC=C:\Users\Public
+	RLSSVCPORT=22112
+	SESSIONNAME=Console
+	SYSTEMDRIVE=C:
+	SYSTEMROOT=C:\WINDOWS
+	TEMP=C:\Users\domi1\AppData\Local\Temp
+	TMP=C:\Users\domi1\AppData\Local\Temp
+	USERDOMAIN=WHITENIGGER
+	USERDOMAIN_ROAMINGPROFILE=WHITENIGGER
+	USERNAME=domi1
+	USERPROFILE=C:\Users\domi1
+	VBOX_HWVIRTEX_IGNORE_SVM_IN_USE=1
+	VBOX_MSI_INSTALL_PATH=C:\Program Files\Oracle\VirtualBox\
+	WINDIR=C:\WINDOWS
+	WSLENV=WT_SESSION:WT_PROFILE_ID:
+	WT_PROFILE_ID={0caa0dad-35be-5f56-a8ff-afceeeaa6101}
+	WT_SESSION=f3692e13-3c34-45df-95e1-4f8865f0abdf
+
+pyproject.toml:
+[build-system]
+requires = ["briefcase>=0.3.20"]
+build-backend = "briefcase.integrations setuptools"
+
+[tool.briefcase]
+project_name = "Board Game Calculator"
+bundle = "com.example"
+version = "0.1.0"
+url = "https://example.com/board-game-calculator"
+license = "MIT"
+author = "Your Name"
+author_email = "you@example.com"
+
+[tool.briefcase.app.boardgamecalculator]
+formal_name = "Board Game Calculator"
+description = "A four-player board game score calculator."
+long_description = "Track four players, enter round predictions and actual scores, and automatically calculate points."
+sources = ["src/boardgamecalculator"]
+requires = [
+    "toga>=0.5.3",
+]
+
+[tool.briefcase.app.boardgamecalculator.android]
+requires = [
+    "toga-android>=0.5.3",
+]
+
+Briefcase Log:
+[16:52:06]                                                                                                                                                            console.py:367
+           ********************************************************************************                                                                           console.py:367
+           **                  WARNING: Deprecated author configuration                  **                                                                           console.py:367
+           ********************************************************************************                                                                           console.py:367
+                                                                                                                                                                      console.py:367
+             The `author` and `author_email` settings have been deprecated in favour of a                                                                             console.py:367
+             PEP 621 formatted `authors` setting.                                                                                                                     console.py:367
+                                                                                                                                                                      console.py:367
+             Update your configuration to use `authors`:                                                                                                              console.py:367
+                                                                                                                                                                      console.py:367
+                 authors = [                                                                                                                                          console.py:367
+                     {name = "Your Name", email = "you@example.com"},                                                                                                 console.py:367
+                 ]                                                                                                                                                    console.py:367
+                                                                                                                                                                      console.py:367
+             See https://briefcase.beeware.org/en/latest/reference/configuration/#authors                                                                             console.py:367
+                                                                                                                                                                      console.py:367
+           ********************************************************************************                                                                           console.py:367
+                                                                                                                                                                      console.py:367
+           ********************************************************************************                                                                           console.py:367
+           **                       WARNING: Invalid project name                        **                                                                           console.py:367
+           ********************************************************************************                                                                           console.py:367
+                                                                                                                                                                      console.py:367
+             'Board Game Calculator' is not a valid PEP 621 project name and cannot be                                                                                console.py:367
+             normalized. Briefcase currently accepts invalid `project_name` values in the                                                                             console.py:367
+             `[tool.briefcase]` configuration, but this may become an error in a future                                                                               console.py:367
+             version.                                                                                                                                                 console.py:367
+                                                                                                                                                                      console.py:367
+             Update `project_name` to a valid PEP 621 project name.                                                                                                   console.py:367
+                                                                                                                                                                      console.py:367
+           ********************************************************************************                                                                           console.py:367
+                                                                                                                                                                        rcedit.py:47
+           [rcedit] RCEdit was not found; downloading and installing...                                                                                                 rcedit.py:47
+[16:52:07] Downloading rcedit-x64.exe...                                                                                                                                 file.py:357
+           rcedit-x64.exe hash verified (sha256).                                                                                                                        file.py:569
+                                                                                                                                                                   windows_sdk.py:82
+           [Windows SDK] Finding Suitable Installation...                                                                                                          windows_sdk.py:82
+                                                                                                                                                                       create.py:990
+           [boardgamecalculator] Generating application template...                                                                                                    create.py:990
+           Assigning boardgamecalculator an application GUID of a0462135-838c-51e1-8c27-5064fb4eb07a                                                                 __init__.py:198
+           Using app template: https://github.com/beeware/briefcase-windows-app-template.git, branch v0.4.8                                                             base.py:1511
+           Cloning template 'https://github.com/beeware/briefcase-windows-app-template.git'...                                                                          base.py:1308
+[16:52:08] Using existing template (sha 0556e8123233f43a2281fbd3ecbb4100039b495e, updated Wed Dec  9 14:24:31 2026)                                                     base.py:1379
+[16:52:09]                                                                                                                                                            create.py:1019
+           [boardgamecalculator] Installing support package...                                                                                                        create.py:1019
+           Using support package https://www.python.org/ftp/python/3.13.17/python-3.13.17-embeddable-amd64.zip                                                         create.py:466
+           Downloading python-3.13.17-embeddable-amd64.zip...                                                                                                            file.py:357
+[16:52:10] python-3.13.17-embeddable-amd64.zip hash verified (sha256).                                                                                                   file.py:569
+           Unpacking support package... started                                                                                                                        create.py:318
+           Unpacking support package... done                                                                                                                           create.py:318
+                                                                                                                                                                      create.py:1022
+           [boardgamecalculator] Creating app environment...                                                                                                          create.py:1022
+           Creating virtual environment (venv-windows-AMD64)... started                                                                                                   venv.py:42
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\domi1\AppData\Local\Programs\Python\Python313\python.exe' -m venv --without-pip                                                       subprocess.py:845
+           'C:\Users\domi1\Downloads\board_game_calculator\.briefcase\boardgamecalculator\venv-windows-AMD64'                                                                       
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     C:\Users\domi1\Downloads\board_game_calculator                                                                                                  subprocess.py:845
+           >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+           Creating virtual environment (venv-windows-AMD64)... done                                                                                                      venv.py:42
+                                                                                                                                                                      create.py:1036
+           [boardgamecalculator] Installing stub binary...                                                                                                            create.py:1036
+           Using stub binary https://briefcase-support.s3.amazonaws.com/python/3.13/windows/GUI-Stub-3.13-amd64-b17.zip                                                create.py:592
+[16:52:11] Downloading GUI-Stub-3.13-amd64-b17.zip...                                                                                                                    file.py:357
+           GUI-Stub-3.13-amd64-b17.zip hash verified (sha256).                                                                                                           file.py:569
+           Installing stub binary... started                                                                                                                           create.py:523
+           Installing stub binary... done                                                                                                                              create.py:523
+                                                                                                                                                                      create.py:1039
+           [boardgamecalculator] Installing application code...                                                                                                       create.py:1039
+           Installing src/boardgamecalculator... started                                                                                                               create.py:776
+           Installing src/boardgamecalculator... done                                                                                                                  create.py:776
+                                                                                                                                                                      create.py:1042
+           [boardgamecalculator] Installing requirements...                                                                                                           create.py:1042
+           Installing app requirements... started                                                                                                                      create.py:694
+                                                                                                                                                                   subprocess.py:845
+           >>> Running Command:                                                                                                                                    subprocess.py:845
+           >>>     'C:\Users\domi1\AppData\Local\Programs\Python\Python313\python.exe' -u -X utf8 -m pip --python                                                  subprocess.py:845
+           'C:\Users\domi1\Downloads\board_game_calculator\.briefcase\boardgamecalculator\venv-windows-AMD64\Scripts\python.exe' install                                            
+           --disable-pip-version-check --no-user --upgrade                                                                                                                          
+           '--target=C:\Users\domi1\Downloads\board_game_calculator\build\boardgamecalculator\windows\app\src\app_packages' --only-binary :all: 'toga>=0.5.3'                       
+           >>> Working Directory:                                                                                                                                  subprocess.py:845
+           >>>     C:\Users\domi1\Downloads\board_game_calculator                                                                                                  subprocess.py:845
+[16:52:12] Collecting toga>=0.5.3                                                                                                                                  subprocess.py:196
+             Using cached toga-0.6.0-py3-none-any.whl.metadata (4.3 kB)                                                                                            subprocess.py:196
+           Collecting toga-winforms==0.6.0 (from toga>=0.5.3)                                                                                                      subprocess.py:196
+             Using cached toga_winforms-0.6.0-py3-none-any.whl.metadata (3.5 kB)                                                                                   subprocess.py:196
+           Collecting platformdirs>=4.1 (from toga-winforms==0.6.0->toga>=0.5.3)                                                                                   subprocess.py:196
+             Using cached platformdirs-4.16.0-py3-none-any.whl.metadata (5.7 kB)                                                                                   subprocess.py:196
+           Collecting pythonnet>=3.0.0 (from toga-winforms==0.6.0->toga>=0.5.3)                                                                                    subprocess.py:196
+             Using cached pythonnet-3.2.1-cp311.cp312.cp313.cp314.cp315-none-any.whl.metadata (6.5 kB)                                                             subprocess.py:196
+           Collecting toga-core==0.6.0 (from toga-winforms==0.6.0->toga>=0.5.3)                                                                                    subprocess.py:196
+             Using cached toga_core-0.6.0-py3-none-any.whl.metadata (4.0 kB)                                                                                       subprocess.py:196
+           Collecting pillow>=10.0.0 (from toga-winforms==0.6.0->toga>=0.5.3)                                                                                      subprocess.py:196
+             Using cached pillow-13.0.0-cp313-cp313-win_amd64.whl.metadata (9.3 kB)                                                                                subprocess.py:196
+           Collecting dotnet-WebView2.WinForms>=1.0.4078.44 (from toga-winforms==0.6.0->toga>=0.5.3)                                                               subprocess.py:196
+             Using cached dotnet_webview2_winforms-1.0.4402.50-py3-none-win_amd64.whl.metadata (4.2 kB)                                                            subprocess.py:196
+           Collecting travertino==0.6.0 (from toga-core==0.6.0->toga-winforms==0.6.0->toga>=0.5.3)                                                                 subprocess.py:196
+             Using cached travertino-0.6.0-py3-none-any.whl.metadata (3.0 kB)                                                                                      subprocess.py:196
+           Collecting clr_loader<0.4.0,>=0.3.1 (from pythonnet>=3.0.0->toga-winforms==0.6.0->toga>=0.5.3)                                                          subprocess.py:196
+             Using cached clr_loader-0.3.1-py3-none-any.whl.metadata (1.4 kB)                                                                                      subprocess.py:196
+[16:52:13] Collecting cffi>=1.17 (from clr_loader<0.4.0,>=0.3.1->pythonnet>=3.0.0->toga-winforms==0.6.0->toga>=0.5.3)                                              subprocess.py:196
+             Using cached cffi-2.1.1-cp313-cp313-win_amd64.whl.metadata (2.6 kB)                                                                                   subprocess.py:196
+           Collecting pycparser (from cffi>=1.17->clr_loader<0.4.0,>=0.3.1->pythonnet>=3.0.0->toga-winforms==0.6.0->toga>=0.5.3)                                   subprocess.py:196
+             Using cached pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)                                                                                        subprocess.py:196
+           Using cached toga-0.6.0-py3-none-any.whl (3.4 kB)                                                                                                       subprocess.py:196
+           Using cached toga_winforms-0.6.0-py3-none-any.whl (152 kB)                                                                                              subprocess.py:196
+           Using cached toga_core-0.6.0-py3-none-any.whl (159 kB)                                                                                                  subprocess.py:196
+           Using cached travertino-0.6.0-py3-none-any.whl (23 kB)                                                                                                  subprocess.py:196
+           Using cached dotnet_webview2_winforms-1.0.4402.50-py3-none-win_amd64.whl (267 kB)                                                                       subprocess.py:196
+           Using cached pillow-13.0.0-cp313-cp313-win_amd64.whl (7.3 MB)                                                                                           subprocess.py:196
+           Using cached platformdirs-4.16.0-py3-none-any.whl (95 kB)                                                                                               subprocess.py:196
+           Using cached pythonnet-3.2.1-cp311.cp312.cp313.cp314.cp315-none-any.whl (222 kB)                                                                        subprocess.py:196
+           Using cached clr_loader-0.3.1-py3-none-any.whl (55 kB)                                                                                                  subprocess.py:196
+           Using cached cffi-2.1.1-cp313-cp313-win_amd64.whl (185 kB)                                                                                              subprocess.py:196
+           Using cached pycparser-3.12-py3-none-any.whl (62 kB)                                                                                                    subprocess.py:196
+           Installing collected packages: travertino, pycparser, platformdirs, pillow, toga-core, cffi, clr_loader, pythonnet, dotnet-WebView2.WinForms,           subprocess.py:196
+           toga-winforms, toga                                                                                                                                                      
+[16:52:14]                                                                                                                                                         subprocess.py:196
+           Successfully installed cffi-2.1.1 clr_loader-0.3.1 dotnet-WebView2.WinForms-1.0.4402.50 pillow-13.0.0 platformdirs-4.16.0 pycparser-3.12                subprocess.py:196
+           pythonnet-3.2.1 toga-0.6.0 toga-core-0.6.0 toga-winforms-0.6.0 travertino-0.6.0                                                                                          
+           >>> Return code: 0                                                                                                                                      subprocess.py:845
+                                                                                                                                                                   subprocess.py:845
+           Installing app requirements... done                                                                                                                         create.py:694
+                                                                                                                                                                      create.py:1045
+           [boardgamecalculator] Installing application resources...                                                                                                  create.py:1045
+           Installing license... started                                                                                                                             __init__.py:451
+           Installing license... errored                                                                                                                             __init__.py:451
+                                                                                                                                                                      __main__.py:42
+           Your project does not include any license files.                                                                                                           __main__.py:43
+                                                                                                                                                                      __main__.py:43
+           Ensure your `pyproject.toml` is in PEP 639 format and specifies at least                                                                                   __main__.py:43
+           one file in the `license-files` setting.                                                                                                                   __main__.py:43
+           Saving log... started                                                                                                                                      console.py:566
+
+Main thread traceback:
+╭─────────────────────────────────────────────────────────────────────── Traceback (most recent call last) ────────────────────────────────────────────────────────────────────────╮
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\__main__.py:27 in main                                                                        │
+│                                                                                                                                                                                  │
+│   24 │   │   │   Path.cwd() / "pyproject.toml",                                                                                                                                  │
+│   25 │   │   │   overrides=overrides,                                                                                                                                            │
+│   26 │   │   )                                                                                                                                                                   │
+│ ❱ 27 │   │   command(**options)                                                                                                                                                  │
+│   28 │   except HelpText as e:                                                                                                                                                   │
+│   29 │   │   console.info()                                                                                                                                                      │
+│   30 │   │   console.info(str(e))                                                                                                                                                │
+│                                                                                                                                                                                  │
+│ ╭─────────────────────────────────────────────────────────────────────────────────── locals ───────────────────────────────────────────────────────────────────────────────────╮ │
+│ │       command = <briefcase.platforms.windows.app.WindowsAppBuildCommand object at 0x000002903488B8C0>                                                                        │ │
+│ │       console = <briefcase.console.Console object at 0x00000290312DB380>                                                                                                     │ │
+│ │             e = BriefcaseCommandError('Your project does not include any license files.\n\nEnsure your `pyproject.toml` is in PEP 639 format and specifies at least\none     │ │
+│ │                 file in the `license-files` setting.\n')                                                                                                                     │ │
+│ │ extra_cmdline = []                                                                                                                                                           │ │
+│ │       options = {                                                                                                                                                            │ │
+│ │                 │   'update': False,                                                                                                                                         │ │
+│ │                 │   'update_requirements': False,                                                                                                                            │ │
+│ │                 │   'update_support': False,                                                                                                                                 │ │
+│ │                 │   'update_stub': False,                                                                                                                                    │ │
+│ │                 │   'update_resources': False,                                                                                                                               │ │
+│ │                 │   'no_update': False,                                                                                                                                      │ │
+│ │                 │   'test_mode': False,                                                                                                                                      │ │
+│ │                 │   'debugger': None                                                                                                                                         │ │
+│ │                 }                                                                                                                                                            │ │
+│ │     overrides = {}                                                                                                                                                           │ │
+│ │        result = 200                                                                                                                                                          │ │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯ │
+│                                                                                                                                                                                  │
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\commands\build.py:167 in __call__                                                             │
+│                                                                                                                                                                                  │
+│   164 │   │                                                                                                                                                                      │
+│   165 │   │   state = None                                                                                                                                                       │
+│   166 │   │   for _, app_obj in sorted(finalized_apps.items()):                                                                                                                  │
+│ ❱ 167 │   │   │   state = self._build_app(                                                                                                                                       │
+│   168 │   │   │   │   app_obj,                                                                                                                                                   │
+│   169 │   │   │   │   recreate=recreate,                                                                                                                                         │
+│   170 │   │   │   │   update=update,                                                                                                                                             │
+│                                                                                                                                                                                  │
+│ ╭────────────────────────────────────────────────── locals ───────────────────────────────────────────────────╮                                                                  │
+│ │                   _ = 'boardgamecalculator'                                                                 │                                                                  │
+│ │                 app = None                                                                                  │                                                                  │
+│ │            app_name = None                                                                                  │                                                                  │
+│ │             app_obj = <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>                           │                                                                  │
+│ │       apps_to_build = {'boardgamecalculator': <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>}  │                                                                  │
+│ │            debugger = None                                                                                  │                                                                  │
+│ │      finalized_apps = {'boardgamecalculator': <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>}  │                                                                  │
+│ │           no_update = False                                                                                 │                                                                  │
+│ │             options = {}                                                                                    │                                                                  │
+│ │            recreate = None                                                                                  │                                                                  │
+│ │                self = <briefcase.platforms.windows.app.WindowsAppBuildCommand object at 0x000002903488B8C0> │                                                                  │
+│ │               state = None                                                                                  │                                                                  │
+│ │           test_mode = False                                                                                 │                                                                  │
+│ │              update = False                                                                                 │                                                                  │
+│ │ update_requirements = False                                                                                 │                                                                  │
+│ │    update_resources = False                                                                                 │                                                                  │
+│ │         update_stub = False                                                                                 │                                                                  │
+│ │      update_support = False                                                                                 │                                                                  │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────╯                                                                  │
+│                                                                                                                                                                                  │
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\commands\build.py:82 in _build_app                                                            │
+│                                                                                                                                                                                  │
+│    79 │   │   │   recreate = False                                                                                                                                               │
+│    80 │   │                                                                                                                                                                      │
+│    81 │   │   if needs_create or recreate:                                                                                                                                       │
+│ ❱  82 │   │   │   state = self.create_command(app, recreate=recreate, **options)                                                                                                 │
+│    83 │   │   elif (                                                                                                                                                             │
+│    84 │   │   │   update  # An explicit update has been requested                                                                                                                │
+│    85 │   │   │   or update_requirements  # An explicit requirements update has been requested                                                                                   │
+│                                                                                                                                                                                  │
+│ ╭────────────────────────────────────────────────── locals ───────────────────────────────────────────────────╮                                                                  │
+│ │                 app = <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>                           │                                                                  │
+│ │        needs_create = True                                                                                  │                                                                  │
+│ │           no_update = False                                                                                 │                                                                  │
+│ │             options = {}                                                                                    │                                                                  │
+│ │            recreate = False                                                                                 │                                                                  │
+│ │                self = <briefcase.platforms.windows.app.WindowsAppBuildCommand object at 0x000002903488B8C0> │                                                                  │
+│ │              update = False                                                                                 │                                                                  │
+│ │ update_requirements = False                                                                                 │                                                                  │
+│ │    update_resources = False                                                                                 │                                                                  │
+│ │         update_stub = False                                                                                 │                                                                  │
+│ │      update_support = False                                                                                 │                                                                  │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────╯                                                                  │
+│                                                                                                                                                                                  │
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\commands\create.py:1092 in __call__                                                           │
+│                                                                                                                                                                                  │
+│   1089 │   │                                                                                                                                                                     │
+│   1090 │   │   state = None                                                                                                                                                      │
+│   1091 │   │   for _, app_obj in sorted(finalized_apps.items()):                                                                                                                 │
+│ ❱ 1092 │   │   │   state = self.create_app(                                                                                                                                      │
+│   1093 │   │   │   │   app_obj,                                                                                                                                                  │
+│   1094 │   │   │   │   recreate=recreate,                                                                                                                                        │
+│   1095 │   │   │   │   **full_options(state, options),                                                                                                                           │
+│                                                                                                                                                                                  │
+│ ╭──────────────────────────────────────────────── locals ─────────────────────────────────────────────────╮                                                                      │
+│ │              _ = 'boardgamecalculator'                                                                  │                                                                      │
+│ │            app = <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>                            │                                                                      │
+│ │       app_name = None                                                                                   │                                                                      │
+│ │        app_obj = <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>                            │                                                                      │
+│ │ apps_to_create = {'boardgamecalculator': <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>}   │                                                                      │
+│ │ finalized_apps = {'boardgamecalculator': <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>}   │                                                                      │
+│ │        options = {}                                                                                     │                                                                      │
+│ │       recreate = False                                                                                  │                                                                      │
+│ │           self = <briefcase.platforms.windows.app.WindowsAppCreateCommand object at 0x000002903488BE00> │                                                                      │
+│ │          state = None                                                                                   │                                                                      │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────╯                                                                      │
+│                                                                                                                                                                                  │
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\commands\create.py:1048 in create_app                                                         │
+│                                                                                                                                                                                  │
+│   1045 │   │   │   self.console.info(                                                                                                                                            │
+│   1046 │   │   │   │   "Installing application resources...", prefix=app.app_name                                                                                                │
+│   1047 │   │   │   )                                                                                                                                                             │
+│ ❱ 1048 │   │   │   self.install_app_resources(app=app)                                                                                                                           │
+│   1049 │   │   │                                                                                                                                                                 │
+│   1050 │   │   │   if venv.provides_python:                                                                                                                                      │
+│   1051 │   │   │   │   self.console.info(                                                                                                                                        │
+│                                                                                                                                                                                  │
+│ ╭────────────────────────────────────────────────────── locals ───────────────────────────────────────────────────────╮                                                          │
+│ │         app = <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>                                           │                                                          │
+│ │ bundle_path = WindowsPath('C:/Users/domi1/Downloads/board_game_calculator/build/boardgamecalculator/windows/app')   │                                                          │
+│ │     options = {}                                                                                                    │                                                          │
+│ │    recreate = False                                                                                                 │                                                          │
+│ │        self = <briefcase.platforms.windows.app.WindowsAppCreateCommand object at 0x000002903488BE00>                │                                                          │
+│ │        venv = <briefcase.integrations.virtual_environment.venv.VenvVirtualEnvironment object at 0x0000029036376270> │                                                          │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯                                                          │
+│                                                                                                                                                                                  │
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\platforms\windows\__init__.py:452 in install_app_resources                                    │
+│                                                                                                                                                                                  │
+│   449 │   │                                                                                                                                                                      │
+│   450 │   │   # Install the license.                                                                                                                                             │
+│   451 │   │   with self.console.wait_bar("Installing license..."):                                                                                                               │
+│ ❱ 452 │   │   │   self.install_license(app)                                                                                                                                      │
+│   453 │                                                                                                                                                                          │
+│   454 │   def install_managed_python_env(                                                                                                                                        │
+│   455 │   │   self,                                                                                                                                                              │
+│                                                                                                                                                                                  │
+│ ╭─────────────────────────────────────────────────────────────────── locals ───────────────────────────────────────────────────────────────────╮                                 │
+│ │                  app = <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>                                                           │                                 │
+│ │ install_scripts_path = WindowsPath('C:/Users/domi1/Downloads/board_game_calculator/build/boardgamecalculator/windows/app/extras/_installer') │                                 │
+│ │       installer_path = '_installer'                                                                                                          │                                 │
+│ │         post_install = None                                                                                                                  │                                 │
+│ │        pre_uninstall = None                                                                                                                  │                                 │
+│ │                 self = <briefcase.platforms.windows.app.WindowsAppCreateCommand object at 0x000002903488BE00>                                │                                 │
+│ ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯                                 │
+│                                                                                                                                                                                  │
+│ C:\Users\domi1\AppData\Local\Programs\Python\Python313\Lib\site-packages\briefcase\platforms\windows\__init__.py:359 in install_license                                          │
+│                                                                                                                                                                                  │
+│   356 │   │   ]                                                                                                                                                                  │
+│   357 │   │                                                                                                                                                                      │
+│   358 │   │   if len(app.license_files) == 0:                                                                                                                                    │
+│ ❱ 359 │   │   │   raise BriefcaseCommandError("""\                                                                                                                               │
+│   360 Your project does not include any license files.                                                                                                                           │
+│   361                                                                                                                                                                            │
+│   362 Ensure your `pyproject.toml` is in PEP 639 format and specifies at least                                                                                                   │
+│                                                                                                                                                                                  │
+│ ╭────────────────────────────────────────────────────────────── locals ───────────────────────────────────────────────────────────────╮                                          │
+│ │               app = <com.example.boardgamecalculator v0.1.0 FinalizedAppConfig>                                                     │                                          │
+│ │ installed_license = WindowsPath('C:/Users/domi1/Downloads/board_game_calculator/build/boardgamecalculator/windows/app/LICENSE.rtf') │                                          │
+│ │         rtf_files = []                                                                                                              │                                          │
+│ │              self = <briefcase.platforms.windows.app.WindowsAppCreateCommand object at 0x000002903488BE00>                          │                                          │
+│ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯                                          │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+BriefcaseCommandError: Your project does not include any license files.
+
+Ensure your `pyproject.toml` is in PEP 639 format and specifies at least
+one file in the `license-files` setting.
+
